@@ -1,3 +1,2 @@
-require("pangea.opts")
-require("pangea.remap")
+require("pangea")
 require("lazy-plugin-manager")
